@@ -1,7 +1,10 @@
 # Welcome to the sc202210u1e1-Joelstep wiki!
 ## CODIGO EN LENGUAJE EMSANBLADOR
 #Ejercicio 1 y 2 completos para el parcial, sigo con la explicación:
-START)
+
+
+
+(START)
 	@24576  #Verificar si se esta pulsando una tecla
 	D=M
 	@16
@@ -56,3 +59,6 @@ START)
 	D;JLE  #si no, entonces vuelve al inicio para continuar graficando
 	@52
         0;JMP  #Fin del programa
+
+
+Tanto el challenge 1 y el 2 propuestos estan completados, junto a esta sustenctacion, en donde explico donde suceden las partes clave, muchas graciasss y feliz tarde.
