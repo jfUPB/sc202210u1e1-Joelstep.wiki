@@ -1,5 +1,5 @@
 # Welcome to the sc202210u1e1-Joelstep wiki!
-## CODIGO EN LENGUAJE EMSANBLADOR
+## CODIGO EN LENGUAJE ENSAMBLADOR
 #Ejercicio 1 y 2 completos para el parcial, sigo con la explicación:
 
 
@@ -60,5 +60,4 @@
 	@52
         0;JMP  #Fin del programa
 
-
-Tanto el challenge 1 y el 2 propuestos estan completados, junto a esta sustenctacion, en donde explico donde suceden las partes clave, muchas graciasss y feliz tarde.
+Tanto el challenge 1 y el 2 propuestos están completados, junto a esta sustentación, en donde explico donde suceden las partes clave, muchas graciasss y feliz tarde.
