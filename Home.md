@@ -5,19 +5,19 @@
 
 
 (START)
-	@24576  #Verificar si se esta pulsando una tecla
+	@24576 #Verificar si se oprimio una tecla
 	D=M
-	@16
+	@0
 	D;JEQ
-	@68
-	D=D-A #Que tecla se esta pulsando
-	@28
+	@67   #Verificar si se oprimio la F o la C
+	D=D-A
+	@31
 	D;JLE
-	@21  #Inicio de la grafica del cuadrito
+	@8196 #Inicio para el relleno de la pantalla
 	MD=A
-	@10
+	@21
 	M=D
-	@16384
+	@16380
 	D=A
 	@20
 	M=D
@@ -26,38 +26,38 @@
 	M=-1
 	@20
 	D=M
-	@32
+	@1
 	D=D+A
 	@20
 	M=D
 	@21
 	MD=M-1
+	@16   #Si llegó a cero(osea no hay mas para rellenar) vuelve al inicio, esperando la tecla
+	D;JGT
 	@0
-	D;JGT   #Fin de la grafica, y se salta al inicio para comprobar que se esta opriminedo la tecla para borrar o continuar
-	@25     #Inicio del borrador de grafica
-	M=D
+	D;JLE
+	@20  #Inicio para borrar la pantalla
+	D=M
+	@16380
+	D=D-A
+	@0
+	D;JLE
 	@20
 	D=M
-	@32
-	A=D-A
+	@1
+	D=D-A
+        @0  
+        D;JLE
+        A=D
 	M=0
 	@20
 	D=M
-	@32
+	@1
 	D=D-A
 	@20
 	M=D
-	@16384
-	D=M
-	@1
-	D=D+A  #Comprobacion de si esta en blanco el cuadro, si lo esta se salta para finalizar el programa 
-	@52
-	D;JGT
-	@25
-	D=M
-	@0
-	D;JLE  #si no, entonces vuelve al inicio para continuar graficando
-	@52
-        0;JMP  #Fin del programa
+	@31   #Verificar que se vacio al completo
+	D;JMP
+	0;JMP
 
-Tanto el challenge 1 y el 2 propuestos están completados, junto a esta sustentación, en donde explico donde suceden las partes clave, muchas graciasss y feliz tarde.
+##Tanto el challenge 1 y el 2 propuestos están completados, junto a esta sustentación, en donde explico donde suceden las partes clave, muchas graciasss y feliz tarde.
